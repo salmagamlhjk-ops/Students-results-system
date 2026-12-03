@@ -1,0 +1,110 @@
+/* General */
+body {
+    background-color: #f3f4f8;
+    font-family: Arial, sans-serif;
+    color: #252b45;
+}
+
+/* Main Container */
+.main-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Header */
+header h1 {
+    color: #5b4bb7;
+    font-weight: bold;
+}
+
+header p {
+    color: #777777;
+}
+
+/* Form Section */
+.form-section {
+    background-color: #f8f7ff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #e5e0fa;
+}
+
+/* Headings */
+h4 {
+    color: #5545a5;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-control {
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #6554c0;
+    border-color: #6554c0;
+}
+
+.btn-primary:hover {
+    background-color: #50419f;
+}
+
+.btn-success {
+    background-color: #23856a;
+    border-color: #23856a;
+}
+
+/* Students Display */
+.result-box {
+    background-color: #f8f9fc;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e1e4ee;
+    min-height: 60px;
+}
+
+.student-card {
+    background-color: #ffffff;
+    border: 1px solid #e1e4ee;
+    border-right: 4px solid #6554c0;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.student-card h5 {
+    color: #5545a5;
+    font-weight: bold;
+}
+
+/* Mercy Committee Report */
+.report-student {
+    background-color: #eaf7ef;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .main-card {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
